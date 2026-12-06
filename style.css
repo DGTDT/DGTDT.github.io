@@ -2177,6 +2177,42 @@ body:has(.resume-dialog[open]) .resume-dialog,body:has(.resume-dialog[open]) .re
 @media(prefers-reduced-motion:reduce) { .network-wire>i { animation:none!important; } .kerodex-brand-image { transition:none; } }
 
 /* Small engineering annotations carried throughout the page. */
+.next-chapter {
+  display: grid;
+  position: relative;
+  text-align: left;
+  width: min(100%, 440px);
+  gap: 5px;
+  margin-top: 22px;
+  padding: 15px 32px 15px 0;
+  border-block: 1px solid var(--line);
+}
+.next-chapter:hover, .next-chapter:focus-visible {
+  color: var(--accent);
+}
+.next-chapter-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent);
+  font: 11px/1.5 Consolas, monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.next-chapter strong { font-size: clamp(18px, 2.3vw, 24px); line-height: 1.2; }
+.next-chapter-company { color: var(--muted); font-size: 15px; }
+.next-chapter-arrow {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--accent);
+  font-size: 20px;
+}
+.incoming-opportunity { scroll-margin-top: 96px; }
+.incoming-opportunity h3 { font-size: clamp(20px, 2.3vw, 25px); }
+.incoming-opportunity .experience-org { font-size: 14px; }
+.incoming-opportunity .record-label { color: var(--accent); }
 .reading-progress { position:fixed; inset:0 0 auto; height:2px; z-index:90; pointer-events:none; }
 .reading-progress>span { display:block; width:100%; height:100%; background:var(--accent); transform:scaleX(0); transform-origin:left; opacity:.72; }
 .nav a[aria-current="location"] { color:var(--accent); }
